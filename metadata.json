@@ -1,0 +1,6 @@
+{
+  "name": "Mobile DevStudio AI",
+  "description": "Entorno de desarrollo móvil con IA para crear, previsualizar y publicar sitios web en GitHub Pages y compilar apps Android con GitHub Actions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

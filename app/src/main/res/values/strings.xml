@@ -1,0 +1,128 @@
+<resources>
+    <string name="app_name">Mobile DevStudio AI</string>
+    <string name="app_tagline">IDE móvil impulsado por IA para Web y Android</string>
+
+    <!-- Navigation & Main Tabs -->
+    <string name="nav_projects">Proyectos</string>
+    <string name="nav_settings">Ajustes</string>
+    <string name="action_new_project">Nuevo Proyecto</string>
+    <string name="action_back">Volver</string>
+    <string name="action_close">Cerrar</string>
+    <string name="action_cancel">Cancelar</string>
+    <string name="action_save">Guardar</string>
+    <string name="action_delete">Eliminar</string>
+    <string name="action_copy">Copiar</string>
+    <string name="action_share">Compartir</string>
+    <string name="action_open_browser">Abrir en navegador</string>
+
+    <!-- Project Types -->
+    <string name="project_type_web">Proyecto Web</string>
+    <string name="project_type_android">App Android</string>
+    <string name="filter_all">Todos</string>
+    <string name="filter_web">Web</string>
+    <string name="filter_android">Android</string>
+
+    <!-- Quick Templates -->
+    <string name="section_quick_templates">Plantillas Rápidas</string>
+    <string name="section_my_projects">Mis Proyectos</string>
+    <string name="template_landing_title">Landing Page Negocio</string>
+    <string name="template_landing_desc">Sitio moderno responsivo con hero, servicios, testimonios y contacto.</string>
+    <string name="template_whatsapp_title">Catálogo WhatsApp</string>
+    <string name="template_whatsapp_desc">Tienda interactiva con carrito y pedido directo por WhatsApp.</string>
+    <string name="template_android_title">App Android Compose + Room</string>
+    <string name="template_android_desc">Proyecto Kotlin + Jetpack Compose + Room listo para compilar en GitHub Actions.</string>
+
+    <!-- Empty State -->
+    <string name="empty_projects_title">Tu estudio portátil está listo</string>
+    <string name="empty_projects_subtitle">Crea tu primer proyecto Web o Android o inicia desde una plantilla rápida arriba.</string>
+
+    <!-- Workspace Tabs -->
+    <string name="tab_ai_assistant">Asistente IA</string>
+    <string name="tab_preview">Vista Previa</string>
+    <string name="tab_files">Archivos</string>
+    <string name="tab_publish_web">Publicar</string>
+    <string name="tab_build_apk">Compilar APK</string>
+
+    <!-- Chat & Iteration -->
+    <string name="chat_placeholder">Describe qué quieres construir o mejorar…</string>
+    <string name="chat_send">Enviar a Gemini</string>
+    <string name="chat_undo_last_change">Deshacer último cambio</string>
+    <string name="chat_version_history">Historial de versiones</string>
+    <string name="chat_missing_api_key">Configura tu GEMINI_API_KEY en Ajustes para usar el Asistente IA.</string>
+    <string name="chat_go_to_settings">Ir a Ajustes</string>
+
+    <!-- WebView Preview -->
+    <string name="preview_mobile">Vista Móvil</string>
+    <string name="preview_desktop">Vista Escritorio</string>
+    <string name="preview_reload">Recargar vista previa</string>
+    <string name="preview_console">Consola</string>
+    <string name="preview_console_empty">Sin mensajes ni errores de consola.</string>
+    <string name="preview_clear_console">Limpiar consola</string>
+
+    <!-- File Explorer -->
+    <string name="files_new_file">Nuevo archivo</string>
+    <string name="files_edit_mode">Editar código</string>
+    <string name="files_save_changes">Guardar archivo</string>
+
+    <!-- Publish Web -->
+    <string name="publish_web_title">Publicar en GitHub Pages</string>
+    <string name="publish_web_button">Publicar Web en Internet</string>
+    <string name="publish_web_share_whatsapp">Compartir por WhatsApp</string>
+    <string name="publish_web_repo_label">Nombre del repositorio</string>
+
+    <!-- Build Android APK -->
+    <string name="build_apk_title">Compilar APK en GitHub Actions</string>
+    <string name="build_apk_button">Subir y Compilar en GitHub</string>
+    <string name="build_apk_refresh_status">Actualizar estado</string>
+    <string name="build_apk_open_release">Abrir Release y descargar APK</string>
+    <string name="build_apk_open_actions">Ver logs en GitHub Actions</string>
+    <string name="build_status_idle">Listo para subir y compilar</string>
+    <string name="build_status_uploading">Subiendo archivos al repositorio…</string>
+    <string name="build_status_queued">En cola</string>
+    <string name="build_status_in_progress">Compilando</string>
+    <string name="build_status_success">Listo</string>
+    <string name="build_status_failed">Error en compilación</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Ajustes del Estudio</string>
+    <string name="settings_gemini_section">Inteligencia Artificial (Gemini API)</string>
+    <string name="settings_gemini_key_label">GEMINI_API_KEY</string>
+    <string name="settings_gemini_key_hint">Pega tu clave de Google AI Studio (se aplica .trim())</string>
+    <string name="settings_gemini_model_label">Modelo Gemini</string>
+    <string name="settings_gemini_test_button">Probar API Gemini</string>
+
+    <string name="settings_github_section">Cuenta GitHub (Pages y Actions)</string>
+    <string name="settings_github_token_label">GITHUB_TOKEN (Personal Access Token)</string>
+    <string name="settings_github_token_hint">Token con permisos repo y workflow</string>
+    <string name="settings_github_verify_button">Verificar Cuenta GitHub</string>
+
+    <string name="settings_keystore_section">Firma Android (Opcional)</string>
+    <string name="settings_keystore_label">KEYSTORE_BASE64 Maestro</string>
+    <string name="settings_keystore_hint">Cadena Base64 del keystore para inyectar automáticamente como secreto en nuevos repositorios Android</string>
+
+    <string name="settings_updater_section">Actualizaciones de Mobile DevStudio AI</string>
+    <string name="settings_updater_check_button">Buscar nueva versión en GitHub</string>
+    <string name="settings_updater_open_release">Abrir descarga en GitHub Releases</string>
+    <string name="settings_updater_repo_info">Repositorio oficial: neka160925-code/Mobile-DevStudio-AI</string>
+
+    <!-- ZIP Export/Import & GitHub Bidirectional Sync -->
+    <string name="action_export_zip">Exportar .ZIP</string>
+    <string name="action_import_zip">Importar .ZIP</string>
+    <string name="action_import_github">Importar de GitHub</string>
+    <string name="action_push_github">Push a GitHub</string>
+    <string name="github_import_title">Importar Repositorio de GitHub</string>
+    <string name="github_push_title">Push Incremental a GitHub</string>
+    <string name="github_commit_message_label">Mensaje de commit</string>
+    <string name="github_commit_message_hint">Ej: Mejora diseño del hero y corrige estilos</string>
+
+    <!-- Permanent Style Rules & Project Rapid Learning -->
+    <string name="settings_system_prompt_section">🧠 Reglas Permanentes de Estilo (System Prompt)</string>
+    <string name="settings_system_prompt_hint">Se envían automáticamente como systemInstruction en todas las llamadas a Gemini.</string>
+    <string name="settings_system_prompt_label">Instrucciones permanentes para la IA</string>
+    <string name="settings_system_prompt_save">Guardar reglas</string>
+    <string name="settings_system_prompt_reset">Restaurar plantilla</string>
+    <string name="project_notes_title">🧠 Aprendizaje Rápido del Proyecto</string>
+    <string name="project_notes_subtitle">Guarda reglas específicas de este proyecto para que se envíen automáticamente en cada prompt sin repetirlas.</string>
+    <string name="project_notes_placeholder">Ej: No tocar DynamicsProcessing en el ecualizador. Mantener navegación inferior de 4 pestañas.</string>
+    <string name="project_notes_button_label">Notas IA</string>
+</resources>
